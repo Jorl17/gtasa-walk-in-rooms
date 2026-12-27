@@ -1,0 +1,1493 @@
+{
+"AmmuAngelPine": [
+-2100,
+-2468,
+"mp_gun_wall",
+"mp_diner_ceilingdirt",
+"mp_gun_floor"
+],
+"BarberAngelPine": [
+-2125,
+-2360,
+"barbers_wall1",
+"ceilingtile1_128",
+"barbersflr1"
+],
+"CluckinBellAngelPine": [
+-2154,
+-2455,
+"diner_wall5",
+"ceilingtile1_128",
+"cj_tile1"
+],
+"HouseAngelPine": [
+-2075,
+-2317,
+"des_bywall2",
+"ah_badceil",
+"ah_wrnplnks"
+],
+"RestaurantAngelPine": [
+-2097,
+-2340,
+"mp_diner_woodwall",
+"mp_diner_woodwall",
+"mp_diner_floordirt"
+],
+"SheriffAngelPine": [
+-2153,
+-2385,
+"mp_jail_wall",
+"ar_ceiling",
+"ar_floor"
+],
+"SmallBuildingAngelPine": [
+-2111,
+-2478,
+"washapartwall1_256",
+"concpanel_la",
+"ws_stationfloor"
+],
+"TonysFurniture": [
+-2136,
+-2350,
+"mp_apt1_woodpanel",
+"ceiling_256",
+"mp_furn_floor"
+],
+"TruckStopBooth": [
+-1622,
+-2692,
+"cj_white_wall2",
+"cj_white_wall2",
+"ws_stationfloor"
+],
+"TruckStopShop": [
+-1560,
+-2728,
+"mp_diner_woodwall",
+"mp_apt1_ceiling",
+"ws_stationfloor"
+],
+"CinemaAngelPine": [
+-2136,
+-2440,
+"ah_wpaper3",
+"cn_darkceil",
+"mp_motel_carpet1"
+],
+"PhotoLabAngelPine": [
+-2137,
+-2377,
+"pl_plaster",
+"ceiling_256",
+"pl_floor"
+],
+"TrailerAngelPine": [
+-2044,
+-2522,
+"tr_wall2",
+"tr_wood1",
+"trail_wall1"
+],
+"FarmFernRidge": [
+1110,
+-299,
+"des_woodslats1",
+"mp_apt1_ceiling",
+"mp_apt1_roomfloor"
+],
+"GasStationAngelPine": [
+-2230,
+-2562,
+"bigbrick",
+"metal2_256128",
+"concretebigc256"
+],
+"HouseBlueberry": [
+212,
+-113,
+"ah_wpaper12",
+"whiteceil_int",
+"ah_greencarp"
+],
+"BarberDillimore": [
+667,
+-499,
+"wall6",
+"whiteceil_int",
+"cj_tiles_5"
+],
+"HouseDillimore": [
+797,
+-497,
+"ah_wpaper13",
+"wall6",
+"mp_apt1_roomfloor"
+],
+"WelcomePump": [
+681,
+-460,
+"bbar_wall1",
+"mp_diner_wood",
+"mp_diner_wood"
+],
+"StoreAngelPine": [
+-2099,
+-2424,
+"vgs_whitewall_128",
+"gun_ceiling1128",
+"b_wtilesreflect"
+],
+"DinerMontgomery": [
+1299,
+229,
+"mp_diner_wall",
+"gun_ceiling1128",
+"dinerfloor01_128"
+],
+"AmmuPalomino": [
+2335,
+52,
+"ammu_wall",
+"ammu_floor",
+"ammu_floor"
+],
+"RecordsAngelPine": [
+-2132,
+-2370,
+"br_plaster",
+"br_boards",
+"br_floor"
+],
+"ChurchPalomino": [
+2257,
+-52,
+"ws_vic_wood1",
+"mp_diner_woodwall",
+"mp_apt1_roomfloor"
+],
+"HouseWhetstone": [
+-1441,
+-1549,
+"ah_yelplnks",
+"whiteceil_int",
+"ah_plnks1"
+],
+"PawnAngelPine": [
+-2125,
+-2408,
+"cj_white_wall2",
+"tiletop",
+"ws_stationfloor"
+],
+"DinerBlueberry": [
+302,
+-194,
+"cj_white_wall2",
+"gun_ceiling3",
+"db_floor"
+],
+"PizzaBlueberry": [
+208,
+-193,
+"bow_sub_walltiles",
+"ceilingtile1_128",
+"pz_floor"
+],
+"PizzaPalomino": [
+2328,
+75,
+"mp_apt1_woodpanel",
+"cj_white_wall2",
+"ab_tile1"
+],
+"HousePalomino": [
+2234,
+177,
+"elm_treegrn4",
+"cj_white_wall2",
+"wood02s"
+],
+"SawmillAngelPine": [
+-2003,
+-2390,
+"sm_boards",
+"corrroof_64hv",
+"sm_floor"
+],
+"MiniMartDillimore": [
+702,
+-547,
+"me_paint",
+"gun_ceiling1128",
+"me_lino"
+],
+"LoanAndToolsAngelPine": [
+-2176,
+-2413,
+"mcstraps_wall2",
+"cj_white_wall2",
+"ws_stationfloor"
+],
+"LilProbeInn": [
+-95,
+1375,
+"offwhitebrix",
+"brwall_128",
+"planks01"
+],
+"MistysGarcia": [
+-2237,
+-89,
+"gb_nastybar03",
+"gb_nastybar04",
+"gb_nastybar08"
+],
+"RestaurantBarrancas": [
+-862,
+1526,
+"sw_barnwood1",
+"corrugated5_64hv",
+"planks01"
+],
+"BarberQuebrados": [
+-1451,
+2586,
+"ar_bqplaster",
+"ar_bqplaster",
+"ah_flroortile11"
+],
+"StationFlint": [
+-76,
+-1174,
+"bigbrick",
+"ceilingtile1_128",
+"mp_gs_pooltiles"
+],
+"LocalsTavern": [
+1359,
+314,
+"lt_planks",
+"lt_dark",
+"lt_floor"
+],
+"ShopDillimore": [
+812,
+-551,
+"sw_barnwood1",
+"sd_tin",
+"boardwalk_la"
+],
+"MotelAngelPine": [
+-2191,
+-2252,
+"burglry_wall5",
+"mp_apt1_ceiling",
+"carp20s"
+],
+"RoadsideQuebrados": [
+-1321,
+2701,
+"rq_plaster",
+"des_woodslats2",
+"floorboard256128"
+],
+"DinerCarSF": [
+-2533,
+1216,
+"nc_quilt",
+"nc_vault",
+"metal1_128"
+],
+"HerbShopChinatown": [
+-2238,
+691,
+"ch_wall",
+"ch_wall",
+"ch_floor"
+],
+"PalominoShopFlat": [
+2328,
+18,
+"cj_white_wall2",
+"whiteceil_int",
+"cj_wood1"
+],
+"HouseFortCarson": [
+-370,
+1174,
+"des_bywall2",
+"beigehotel_128",
+"planks01"
+],
+"GannetBayside": [
+-2334,
+2536,
+"darkplanks1",
+"ws_decking1",
+"metal1_128"
+],
+"DoughnutsFortCarson": [
+-144,
+1230,
+"cj_white_wall2",
+"kr_ceiling",
+"kr_floor"
+],
+"TuffNutDonuts": [
+-2776,
+786,
+"tile_test3",
+"ceiling_256",
+"tile_test3"
+],
+"SFRestaurant": [
+-2468,
+128,
+"rs_red",
+"rs_plaster",
+"rs_floor"
+],
+"OldStripBarLV": [
+2440,
+2069,
+"ob_grain",
+"ob_ceiling",
+"ob_carpet"
+],
+"SurfSnacksSantaMaria": [
+391,
+-1897,
+"sq_wall",
+"sq_ceil",
+"sq_floor"
+],
+"AmmuBlueberry": [
+249,
+-177,
+"ammu_wall",
+"cj_white_wall2",
+"mp_diner_woodwall"
+],
+"StoreBlueberry": [
+264,
+-158,
+"sb_block",
+"mp_apt1_ceiling",
+"des_ghotwood1"
+],
+"CluckinBellDesert": [
+183,
+1180,
+"diner_wall5",
+"ceilingtile1_128",
+"cj_tile1"
+],
+"WeddingChapelLV": [
+2448,
+1292,
+"ar_paper",
+"ar_white",
+"mp_motel_carpet1"
+],
+"PaintersCabin": [
+-583,
+-1038,
+"ar_logs",
+"des_ghotwood1",
+"sw_woodflloor"
+],
+"HarbourLS": [
+2475,
+-2395,
+"sanpedock1",
+"sjmpostback",
+"ws_stationfloor"
+],
+"PrintShopRoca": [
+2391,
+2764,
+"ps_block",
+"cj_white_wall2",
+"ps_concrete"
+],
+"BoatEnginesSF": [
+-1711,
+-58,
+"hm_white",
+"mp_diner_woodwall",
+"hm_floor"
+],
+"DesertRocks": [
+611,
+1550,
+"rk_boards",
+"rk_tin",
+"rk_floor"
+],
+"SeaLegs": [
+-1835,
+1332,
+"wall6",
+"ah_whitpanelceil",
+"boardwalk_la"
+],
+"HouseVenturasWest": [
+1437,
+1895,
+"badhousewallc01_128",
+"ar_ceiling",
+"ws_alley2_128_plain"
+],
+"RailClubLV": [
+1409,
+1148,
+"cj_white_wall2",
+"gun_ceiling3",
+"ws_stationfloor"
+],
+"BrujasMuseumDesert": [
+-676,
+2703,
+"des_greyslats",
+"des_ghotwood1",
+"des_woodslats2"
+],
+"PoliceDillimore": [
+618,
+-564,
+"coptop_brown",
+"ar_ceil",
+"pol_flr164"
+],
+"BottledShips": [
+2162,
+-102,
+"ar_upper",
+"ar_upper",
+"ar_floor"
+],
+"ChiliadRescue": [
+-2413,
+-2183,
+"cj_white_wall2",
+"cj_white_wall2",
+"ws_stationfloor"
+],
+"PalomaNeon": [
+2591,
+1090,
+"pn_white",
+"pn_white",
+"pn_floor"
+],
+"GolfClubLV": [
+1444,
+2774,
+"gc_green",
+"whiteceil_int",
+"gc_plaid"
+],
+"DoubleFeatureLV": [
+2086,
+2126,
+"cj_white_wall2",
+"cj_white_wall2",
+"dfv_carpet"
+],
+"FosterValley": [
+-2082,
+-860,
+"ws_airportwin1",
+"ws_oldpainted",
+"ws_oldpainted"
+],
+"HouseTierraRobada": [
+-1053,
+1557,
+"ar_board",
+"ar_ceiling",
+"mp_diner_woodwall"
+],
+"DriveIn": [
+111,
+1110,
+"mp_apt1_woodpanel",
+"cj_white_wall2",
+"mp_diner_woodwall"
+],
+"HospitalAllSaints": [
+1166,
+-1323,
+"ar_h_plaster",
+"ar_h_ceil",
+"ar_h_floor"
+],
+"BigEar": [
+-327,
+1541,
+"be_colours",
+"be_ceiling",
+"be_floor"
+],
+"LastLesson": [
+-795,
+2261,
+"des_rustpanel",
+"ll_tin",
+"ll_sand"
+],
+"QuarryBlasters": [
+821,
+862,
+"qb_ply",
+"qb_tin",
+"qb_floor"
+],
+"LindenStation": [
+2849,
+1281,
+"ls_cream",
+"gun_ceiling3",
+"ws_stationfloor"
+],
+"TVTowerSF": [
+-2521,
+-631,
+"cj_white_wall2",
+"gun_ceiling3",
+"mp_motel_carpet1"
+],
+"AirportSF": [
+-1400,
+-297,
+"ar_air_wall",
+"ar_air_conc",
+"ar_air_floor"
+],
+"OceanFlatsLibrary": [
+-2722,
+122,
+"cj_white_wall2",
+"cj_white_wall2",
+"mp_apt1_roomfloor"
+],
+"FalloutShelter": [
+272,
+-1258,
+"bevr03b_law",
+"fs_grain",
+"grass_128hv"
+],
+"LighthouseBayside": [
+-2381,
+2216,
+"lh_glass",
+"lh_wood",
+"lh_floor"
+],
+"FireStationLV": [
+1760,
+2093,
+"fs_paint",
+"fs_ceil",
+"fs_conc"
+],
+"ObservatoryLS": [
+1104,
+-2037,
+"ob_atlas",
+"ob_plaster",
+"ob_mosaic"
+],
+"BowlingLV": [
+2893,
+2491,
+"bw_plaster",
+"whiteceil_int",
+"bw_carpet"
+],
+"HotelSF": [
+-1610,
+770,
+"ah_wpaper12",
+"cj_white_wall2",
+"cj_wood1"
+],
+"TaxiDepotLV": [
+1713,
+947,
+"td_block",
+"td_tile",
+"td_conc"
+],
+"MarinaCourier": [
+738,
+-1425,
+"cj_white_wall2",
+"whiteceil_int",
+"ar_mc_boards"
+],
+"BarnDance": [
+-570,
+-1491,
+"cj_darkwood",
+"cj_darkwood",
+"sw_barnfloor1"
+],
+"ShermanDam": [
+-781,
+2097,
+"sd_colours",
+"sd_ceiling",
+"sd_terrazzo"
+],
+"MooredShip": [
+2834,
+-2363,
+"ms_wall",
+"ms_ceil",
+"ms_floor"
+],
+"MagicTheatreLV": [
+2449,
+1731,
+"mt_palette",
+"mt_ceil",
+"mt_carpet"
+],
+"CountryVet": [
+-395,
+-423,
+"des_greyboards",
+"mp_apt1_ceiling",
+"des_shingles"
+],
+"PostOfficeDesert": [
+-244,
+2717,
+"ar_poplaster",
+"ar_pobead",
+"ar_pofloor"
+],
+"DrainedPoolLV": [
+1145,
+2025,
+"dp_plaster",
+"dp_roof",
+"dp_deck"
+],
+"Moonshiner": [
+-1634,
+-2240,
+"mn_boards",
+"gen_log",
+"cj_wood1"
+],
+"CoastWatch": [
+-279,
+-2169,
+"cw_paint",
+"cw_ceil",
+"cw_floor"
+],
+"TramDepotSF": [
+-1541,
+1093,
+"coasty_bit3_sfe",
+"cj_wood1",
+"sf_pave2"
+],
+"ClockmakerSF": [
+-1870,
+1122,
+"ah_wpaper12",
+"whiteceil_int",
+"mp_diner_wood"
+],
+"PinballHospitalLV": [
+2414,
+979,
+"pb_white",
+"pb_white",
+"pb_lino"
+],
+"PlaneHome": [
+173,
+2642,
+"ar_ph_sw",
+"bonyrd_skin1",
+"bonyrd_skin1"
+],
+"RoadsideWonder": [
+-1509,
+1975,
+"des_woodslats2",
+"rw_pal",
+"floorboard256128"
+],
+"CostumeHouseLS": [
+1200,
+-1127,
+"ar_chclothes",
+"ar_chwood",
+"ar_chfloor"
+],
+"CookieBakerySF": [
+-2233,
+363,
+"kb_plaster",
+"kb_plaster",
+"kb_floor"
+],
+"IceFactoryDesert": [
+512,
+1111,
+"ic_white",
+"ic_ceil",
+"ic_sawfloor"
+],
+"BigLaundryLV": [
+2814,
+984,
+"bl_wall",
+"bl_ceil",
+"bl_conc"
+],
+"MushroomFarm": [
+721,
+272,
+"des_sherrifwall1",
+"ar_barn",
+"trail_wall1"
+],
+"WaxWorksLV": [
+2646,
+1884,
+"wx_plaster",
+"wx_ceil",
+"wx_boards"
+],
+"KiteWorkshop": [
+-1668,
+2551,
+"kw_wall",
+"kw_ceil",
+"trail_wall1"
+],
+"OrganBuilderSF": [
+-2054,
+2,
+"cj_wood1",
+"or_boards",
+"floorboard256128"
+],
+"DockersClubLS": [
+2512,
+-2608,
+"sanpedock1",
+"sanpedock5",
+"sanpedock5"
+],
+"PuppetHouseSF": [
+-2207,
+1075,
+"pp_wall",
+"whiteceil_int",
+"mp_diner_wood"
+],
+"PotteryKiln": [
+-420,
+-1756,
+"des_woodslats2",
+"pk_wall",
+"pk_floor"
+],
+"CarouselBarn": [
+1925,
+160,
+"sw_barnwood4",
+"sw_barnwood4",
+"sw_barnfloor1"
+],
+"SoundStudioLS": [
+616,
+-1089,
+"ar_sspal",
+"ar_ssplaster",
+"ar_sscarpet"
+],
+"ParadeFloats": [
+2239,
+-1953,
+"pf_wall",
+"pf_ceil",
+"pf_conc"
+],
+"HoneyHouse": [
+2352,
+-653,
+"sw_barnwood4",
+"sw_corrugtile",
+"sw_corrugtile"
+],
+"LostLuggageLV": [
+1710,
+1355,
+"ll_wall",
+"ll_tile",
+"ll_floor"
+],
+"BallroomLS": [
+2197,
+-1329,
+"mb_plaster",
+"mb_plaster",
+"mb_boards"
+],
+"SnakeFarm": [
+-155,
+882,
+"mp_diner_woodwall",
+"whiteceil_int",
+"des_shingles"
+],
+"CheeseCellar": [
+-1433,
+-965,
+"rocktq128",
+"ws_tunnelwall2",
+"grasstype4"
+],
+"SkyKitchenLS": [
+1922,
+-2206,
+"ws_whitewall2_top",
+"sk_ceil",
+"ws_corrugated1"
+],
+"FootprintCabin": [
+-1889,
+-1609,
+"mp_diner_woodwall",
+"cj_wood1",
+"cj_wood1"
+],
+"LanternHour": [
+-436,
+-63,
+"sw_barnwood4",
+"sw_corrugtile",
+"cj_wood1"
+],
+"CardSchoolLV": [
+2065,
+2491,
+"cs_wall",
+"cs_ceil",
+"cs_lino"
+],
+"FossilShed": [
+768,
+2087,
+"fs_metal",
+"fs_metal",
+"fs_floor"
+],
+"KeyMakerLS": [
+1449,
+-1858,
+"cj_wood1",
+"ar_kmplaster",
+"cj_wood1"
+],
+"JokeFactoryLV": [
+1049,
+1259,
+"jf_wall",
+"jf_wall",
+"jf_floor"
+],
+"ScarecrowBarn": [
+-390,
+-1150,
+"sc_cloth",
+"sc_cloth",
+"des_ghotwood1"
+],
+"BoardShaperLS": [
+2845,
+-1330,
+"bs_plaster",
+"bs_plaster",
+"bs_plank"
+],
+"FogHornSF": [
+-2909,
+1113,
+"cj_white_wall2",
+"cj_white_wall2",
+"ws_stationfloor"
+],
+"PhoneExchange": [
+1550,
+-30,
+"pe_plank",
+"pe_plank",
+"pe_floor"
+],
+"ProspectorMine": [
+-370,
+2256,
+"des_redrockmid",
+"des_redrockmid",
+"des_dirt1"
+],
+"FishHospitalLV": [
+1949,
+647,
+"ar_fh_plaster",
+"ar_fh_plaster",
+"ar_fh_floor"
+],
+"BellFoundry": [
+-1067,
+-624,
+"bf_brick",
+"bf_oak",
+"bf_earth"
+],
+"CardboardCityLS": [
+1830,
+-1414,
+"ar_ccplaster",
+"ar_ccplaster",
+"ar_ccboards"
+],
+"ParachuteLoft": [
+-1272,
+-660,
+"ws_whitewall2_top",
+"pl_roof",
+"ws_corrugated1"
+],
+"UmbrellaClinicSF": [
+-2592,
+410,
+"uc_plaster",
+"whiteceil_int",
+"mp_diner_wood"
+],
+"CactusHouse": [
+326,
+851,
+"ws_portacabin2",
+"ar_cn_wall",
+"ar_cn_floor"
+],
+"SnowGlobeMaker": [
+-752,
+-133,
+"ar_sg_wall",
+"ar_sg_roof",
+"sw_corrugtile"
+],
+"MarbleRun": [
+-133,
+-94,
+"sw_barnwood2",
+"sw_barnwood1",
+"sw_barnfloor1"
+],
+"PhotoBlockMontgomery": [
+1361,
+201,
+"bs_paint",
+"ah_yelplnks",
+"bs_tile"
+],
+"BusDepotBlueberry": [
+301,
+-169,
+"ar_cinder",
+"concretenewb256",
+"bb_floor"
+],
+"ShopFlatDillimore": [
+668,
+-638,
+"dt_paint",
+"gun_ceiling1128",
+"dt_parquet"
+],
+"StationFortCarson": [
+-222,
+981,
+"sc_paint",
+"gun_ceiling1128",
+"sc_tile"
+],
+"MusicStorePalomino": [
+2312,
+77,
+"ms_paint",
+"gun_ceiling1128",
+"ms_woodfloor"
+],
+"ShopsQuebrados": [
+-1533,
+2615,
+"ar_cinder",
+"ah_yelplnks",
+"concretenewb256"
+],
+"HarborBayside": [
+-2441,
+2312,
+"hb_plaster",
+"gun_ceiling1128",
+"hb_conc"
+],
+"ChapelBayside": [
+-2475,
+2412,
+"cb_paint",
+"cb_ceil",
+"cb_floor"
+],
+"LaserShopPalomino": [
+2310,
+14,
+"ll_paint",
+"gun_ceiling1128",
+"ll_wood"
+],
+"RodeoAuction": [
+284,
+-1439,
+"au_damask",
+"au_paint",
+"au_floor"
+],
+"MapMakerSF": [
+-1818,
+-222,
+"cj_wood1",
+"cj_white_wall2",
+"mp_diner_woodwall"
+],
+"PlateWorksLV": [
+1854,
+1015,
+"ar_pw_ceil",
+"ar_pw_ceil",
+"ar_pw_floor"
+],
+"HomeFortCarson": [
+-253,
+1051,
+"offwhitebrix",
+"ah_yelplnks",
+"des_dirtgrassmixbmp"
+],
+"WarehouseBlueberry": [
+178,
+-324,
+"bf_wall",
+"bf_ceil",
+"bf_floor"
+],
+"MedicalQuebrados": [
+-1515,
+2514,
+"mq_paint",
+"gun_ceiling1128",
+"mq_floor"
+],
+"RowDillimore": [
+696,
+-631,
+"rc_paint",
+"gun_ceiling1128",
+"rc_tile"
+],
+"BlockMontgomery": [
+1330,
+380,
+"des_brick1",
+"ar_tin_ceil",
+"ah_yelplnks"
+],
+"ShopsBarrancas": [
+-822,
+1560,
+"bt_clay",
+"whiteceil_int",
+"bt_tile"
+],
+"LastDropBlueberry": [
+208,
+-58,
+"ah_yelplnks",
+"concretenewb256",
+"ld_floor"
+],
+"TrailerMontgomery": [
+1305,
+185,
+"tm_wall",
+"trail_wall1",
+"tm_carpet"
+],
+"TradingBarrancas": [
+-744,
+1597,
+"tb_plaster",
+"tb_plaster",
+"tb_pine"
+],
+"AdobeBarrancas": [
+-789,
+1557,
+"ab_plaster",
+"ab_reeds",
+"ab_tile"
+],
+"HouseMontgomery": [
+1417,
+327,
+"hm_paint",
+"hm_paint",
+"sanruf"
+],
+"OldHouseBayside": [
+-2587,
+2297,
+"cj_wood1",
+"oh_plaster",
+"oh_herring"
+],
+"MuseumBayside": [
+-2591,
+2355,
+"bm_wood",
+"bm_paint",
+"bm_planks"
+],
+"BailBondsLS": [
+1696,
+-1457,
+"bb_plaster",
+"bb_ceil",
+"bb_lino"
+],
+"WoodHousePalomino": [
+2441,
+-6,
+"wh_pine",
+"wh_ceil",
+"grass_128hv"
+],
+"VillaBayside": [
+-2549,
+2262,
+"vb_paint",
+"vb_ceil",
+"vb_floor"
+],
+"TeacherDillimore": [
+740,
+-561,
+"sw_wallbrick_06",
+"pierdoor02_law",
+"grass_128hv"
+],
+"TownBayside": [
+-2507,
+2278,
+"bo_paint",
+"whiteceil_int",
+"bo_floor"
+],
+"BoardingBayside": [
+-2633,
+2344,
+"bh_board_hi",
+"bh_ceiling",
+"bh_planks"
+],
+"CleanersPalomino": [
+2308,
+32,
+"pc_paint",
+"pc_ceil",
+"pc_tile"
+],
+"FurniturePalomino": [
+2308,
+56,
+"df_wall",
+"ah_yelplnks",
+"df_floor"
+],
+"DesertHouseCarson": [
+-248,
+996,
+"des_sherrifwall1",
+"whiteceil_int",
+"des_dirtgrassmixbmp"
+],
+"MagicianLV": [
+983,
+1879,
+"badhousewall01_128",
+"heliconcrete",
+"heliconcrete"
+],
+"BeachPoliceLS": [
+528,
+-1813,
+"bp_tile",
+"bp_ceil",
+"bp_floor"
+],
+"FamilyDillimore": [
+744,
+-501,
+"fd_paint",
+"whiteceil_int",
+"grass_128hv"
+],
+"VideoRentalLS": [
+1934,
+-2118,
+"vr_wall",
+"vr_ceiling",
+"vr_carpet"
+],
+"BeautyLS": [
+1936,
+-1869,
+"bs_paint",
+"bs_ceiling",
+"bs_terrazzo"
+],
+"CoupleDillimore": [
+755,
+-593,
+"rc_paint",
+"rc_ceil",
+"rc_oakfl"
+],
+"FixerDillimore": [
+770,
+-566,
+"fx_plaster",
+"whiteceil_int",
+"fx_plank"
+],
+"SlotRepairLV": [
+1070,
+1877,
+"ar_sr_wall",
+"ar_sr_ceil",
+"ar_sr_floor"
+],
+"HunterBlueberry": [
+256,
+-117,
+"conc_wall2_128h",
+"hb_ceil",
+"grass_128hv"
+],
+"PosterPrintSF": [
+-2132,
+-56,
+"pp_wbrick",
+"pp_ceil",
+"pp_floor"
+],
+"PropStoreSF": [
+-2104,
+11,
+"ps_brick",
+"ps_timber",
+"ps_conc"
+],
+"UniformsLV": [
+1997,
+2310,
+"ul_block",
+"ul_ceil",
+"ul_floor"
+],
+"TrophiesLV": [
+2149,
+2835,
+"tl_walnut",
+"tl_ceil",
+"tl_floor"
+],
+"FishShopLS": [
+1946,
+-2067,
+"fs_tile_w",
+"fs_ceil",
+"fs_floor"
+],
+"CourierSF": [
+-2274,
+-20,
+"fc_brick",
+"concretenewb256",
+"fc_conc"
+],
+"QuickWeddingLV": [
+2498,
+921,
+"qw_plaster",
+"qw_ceil",
+"qw_carpet"
+],
+"HerbShopSF": [
+-2153,
+-56,
+"hr_wood",
+"hr_plaster",
+"hr_tile"
+],
+"CandlesSF": [
+-2515,
+-50,
+"csf_mural2",
+"csf_ceil",
+"csf_floor"
+],
+"ComicsLS": [
+1039,
+-1193,
+"cm_black",
+"cm_black",
+"cm_floor"
+],
+"RadioHamLS": [
+2019,
+-1656,
+"bow_dryclean_bricks",
+"comptwall2",
+"rh_floor"
+],
+"CanalHouseLS": [
+656,
+-1693,
+"lawshopwall4",
+"ch_ceil",
+"heliconcrete"
+],
+"LocksmithSF": [
+-2108,
+-41,
+"ls_boards",
+"ls_ceil",
+"ls_floor"
+],
+"CastingLS": [
+922,
+-1304,
+"cl_plaster",
+"cl_ceil",
+"cl_carpet"
+],
+"IceFactoryLV": [
+1652,
+1338,
+"iflv_panel",
+"iflv_cceil",
+"iflv_cfloor"
+],
+"GrannyLS": [
+1976,
+-1719,
+"tanboard1",
+"awniningsides1",
+"ah_yelplnks"
+],
+"CustomsShedSF": [
+-1685,
+-28,
+"cs_olive",
+"cs_roof",
+"cs_conc"
+],
+"CountryChurch": [
+-2214,
+-2296,
+"cc_washboards",
+"cc_roofboards",
+"cc_pinefloor"
+],
+"MartialArtsSF": [
+-2236,
+-175,
+"ma_plaster",
+"ma_plaster",
+"ma_floor"
+],
+"YouthClubLS": [
+2145,
+-1601,
+"crakwall1_lae2",
+"ws_rooftarmac1",
+"ws_rooftarmac1"
+],
+"OldHotelLS": [
+1034,
+-1164,
+"oh_mahog",
+"oh_ceil",
+"oh_marble"
+],
+"TrumpeterLS": [
+1905,
+-1110,
+"comptwall10",
+"shingles3",
+"jt_walnut"
+],
+"MotelCarson": [
+-65,
+1220,
+"mc_stucco",
+"mc_ceil",
+"mc_shag1"
+],
+"DealerSchoolLV": [
+2442,
+1088,
+"ds_paint",
+"ds_ceil",
+"ds_carpet"
+],
+"ForestCabin": [
+-2816,
+-1523,
+"fc_logs",
+"fc_ceil",
+"fc_floor"
+],
+"BowlingCarson": [
+-97,
+1177,
+"bc_panel",
+"bc_ceil",
+"bc_carpet"
+],
+"TaxiFlatLS": [
+2285,
+-1916,
+"ctdoon1_las",
+"ws_rooftarmac1",
+"ws_rooftarmac1"
+]
+}

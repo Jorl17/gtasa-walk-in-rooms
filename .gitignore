@@ -1,0 +1,36 @@
+# Built files, logs and pictures. The build scripts and the kit make them again.
+*.asi
+*.exe
+*.dll
+*.log
+*.new
+*.html
+__pycache__/
+tmp/
+*.bin
+/building-marks/*.png
+out/
+# Tools and copies for tests
+/tools/
+/ghidra*/
+/walk-in-rooms/snap/
+# These folders are repositories of their own
+/FusionFixUtils/
+/NFS-XtendedInput-Rumble/
+/NFSU2UltimateFix/
+/SAxense/
+/XtendedInputNG/
+/aleks-dualsense-sa/
+/anim-guard/
+/anim-watch/
+/hdr-output/
+/lock-on-aim/
+/mw-hdr-output/
+/proper-filters/
+/proper-nr-bridge/
+/reVC/
+/retry-mission/
+/scene-traffic/
+/wfp/
+# Written by make_changes.py from the files of other mods
+/mod-patches/changes.h
