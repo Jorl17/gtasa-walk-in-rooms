@@ -33,7 +33,7 @@ You need [Live Traffic Radio](https://www.patreon.com/cw/peter_99). It reads the
 | Setting in `[Music1]` | Meaning |
 |---|---|
 | `Point`, `Sound` | the thing, and the middle between its loudspeakers when it has some |
-| `Station`, `Hours`, `Volume`, `Reach` | the number of the station in Live Traffic Radio, the hours of the day, the volume, and the distance where it is silent |
+| `Station`, `Hours`, `Volume`, `Reach` | the number of the station in [Live Traffic Radio](https://www.patreon.com/cw/peter_99), the hours of the day, the volume, and the distance where it is silent |
 | `Headphones=1` | only CJ hears it, while he stands in front of it |
 | `Room` | the middle, the direction in degrees, half the width and depth, the lowest and the highest point |
 | `Door1` | a door to the street: model, hinge, and its direction when it is shut. Model 0 is an open doorway |
@@ -70,7 +70,7 @@ Each person has a plan for the day: from which hour on they use which spots, or 
 
 Somebody who is dead or has fled comes back when CJ has been more than 65 m away.
 
-**Open San Andreas** also creates people, in ways that you could see. `kit/crowd.py` changes the following:
+**[Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html)** also creates people, in ways that you could see. `kit/crowd.py` changes the following:
 
 - A script that makes people waits until we set its local variable 4 to 1, and lets them go when it is 0.
 - We remove the exits of `[Shop.]`, because customers would be created there in view of the camera. When nobody walks past the shop where CJ is, we bring somebody to one of these points, unseen, but not in missions.
@@ -82,9 +82,9 @@ Somebody who is dead or has fled comes back when CJ has been more than 65 m away
 | `Guest1` | model, type, 1 for somebody who raises their hands when CJ aims at them, point, direction, and the animation: file, name |
 | `ScriptSeat1` | the middle of the body of somebody whom the script puts on a seat. We keep them there until something happens |
 | `Script`, `ScriptSpot1` | the name of the script and how many people it makes, and where they are |
-| `Shop`, `Arrival1` | the middle of a shop, the point in front of its door and how far from there Open San Andreas takes passers-by. Where we bring one |
+| `Shop`, `Arrival1` | the middle of a shop, the point in front of its door and how far from there [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) takes passers-by. Where we bring one |
 | `Busy`, `Staff`, `Lonely` | which `Busy` line of `[General]` counts, how many of the guests work here and are always there, and 1 for a place without neighbours |
-| `Sellers` | how many people Open San Andreas shows here, and where |
+| `Sellers` | how many people [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) shows here, and where |
 
 ## Films and things that turn
 
@@ -98,7 +98,7 @@ There is no limit for the number of places. The lists get their size when we rea
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash. It builds the add-on and the tests:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads). It builds the add-on and the tests:
 
     sh build.sh
 
@@ -109,7 +109,7 @@ These tests need no other files:
 
 These tests need the settings file `AppRecipes.RoomLife.ini` from your own package of the rooms:
 
-- `test_room_life.exe <LiveTrafficRadio.SA.asi> <settings file>` does the same with the homes of the package and with your own Live Traffic Radio, which is only read.
+- `test_room_life.exe <LiveTrafficRadio.SA.asi> <settings file>` does the same with the homes of the package and with your own [Live Traffic Radio](https://www.patreon.com/cw/peter_99), which is only read.
 - `test_crowd.exe <settings file> --all` runs every place for three minutes on a flat floor.
 - `test_crowd.exe <settings file> <folder with the town> <way>` walks CJ through a town and counts the people. The top of `test_crowd.c` describes the files. The folder `town` contains ways through Angel Pine, but not the collision of the town.
 - `sh run_days.sh <settings file> <place> ...` writes what everybody does in a day to `days/day_<place>.txt`. It also needs that town, and a program `../tools/hidden.exe` that is not in this repository.
@@ -119,4 +119,4 @@ These tests need files of the game or of other programs:
 - `test_commands.exe <gta_sa.exe>` runs script commands with the code of your own game.
 - `test_bass.exe <lib folder of Live Traffic Radio> <game folder>` tests the volume, the filter and the sound of a machine, without a sound card.
 - `python tools_py/ifp.py <game folder> --check things.c` compares our animations with the files of the game.
-- `python check_commands.py <sa.json>` compares the arguments of our commands with the command library of Sanny Builder.
+- `python check_commands.py <sa.json>` compares the arguments of our commands with the command library of [Sanny Builder](https://sannybuilder.com).

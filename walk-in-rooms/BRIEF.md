@@ -12,7 +12,7 @@ Your message names the place, its file, its model numbers and what is special ab
 
 ## Before you build
 
-- Find out what the building and its room have, with `python kit/contents.py <teleport> <x> <y>`, the notes in `OSAScripts.ini` of Open San Andreas, and the source text at the end of the script files (.cs, .s) of Enterable Hidden Interiors. Missions, cutscenes, cameras, pickups, save points, dates, machines and shops must keep working or stay reachable. If you cannot keep one of them, stop and report.
+- Find out what the building and its room have, with `python kit/contents.py <teleport> <x> <y>`, the notes in `OSAScripts.ini` of [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html), and the source text at the end of the script files (.cs, .s) of [Enterable Hidden Interiors](https://libertycity.net/files/gta-san-andreas/222241-enterable-hidden-interiors-repatched.html). Missions, cutscenes, cameras, pickups, save points, dates, machines and shops must keep working or stay reachable. If you cannot keep one of them, stop and report.
 - When the building model is on the map more than once, change only this one: `[Map] Swap=<model>, <ours>, x,y,z` in `Place.map_lines`. `places/trailer_angel_pine.py` does it.
 
 ## Quality

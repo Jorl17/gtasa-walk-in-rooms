@@ -1,14 +1,14 @@
 # The kit for walk-in rooms
 
-This folder contains the places, one Python file for each building, and the scripts that build and check them. Use it to give another building a room that people can walk into without a loading screen.
+This folder contains the places, one [Python](https://www.python.org) file for each building, and the scripts that build and check them. Use it to give another building a room that people can walk into without a loading screen.
 
 If you only want to play with the rooms, see the [main readme](../README.md).
 
-We only add files. Open San Andreas, the game and the other mods are not changed. [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) runs the shops in these rooms.
+We only add files. [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html), the game and the other mods are not changed. [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) runs the shops in these rooms.
 
 ## What you need
 
-The same as for building the rooms, see the [main readme](../README.md#what-you-need): the game with its mods, Python 3 with Pillow and NumPy, and the environment variable `SA_GAME` with the folder of the game. Build the two add-ons first, because `build.py` copies them into the mod folder.
+The same as for building the rooms, see the [main readme](../README.md#what-you-need): the game with its mods, [Python 3](https://www.python.org) with [Pillow](https://github.com/python-pillow/Pillow) and [NumPy](https://github.com/numpy/numpy), and the environment variable `SA_GAME` with the folder of the game. Build the two add-ons first, because `build.py` copies them into the mod folder.
 
 ## Make a room
 
@@ -45,9 +45,9 @@ A new room may add things, but everything that the player can find in the origin
 - **The room fits the building.** It has the size of the outside and belongs to this kind of place. The original rooms are often larger than their buildings, so leave out what does not fit, and do not stretch things so that people notice.
 - **The player recognises it.** When the place has a room in the game, compare pictures of both from the same points of view. Bring over the few parts that make people recognise it, usually the arrangement, the walls and floor, the door, the lamps and two or three special things.
 - **It is 1992 in San Andreas.** Use only brands, places and people of the game. Nothing is newer than 1992. What you invent must not contradict the game. Most papers and signs are ordinary, and at most one or two in a room are a joke.
-- **It fits the story.** Some places belong to a person or a mission. A place that nobody should enter yet stays locked, with `[LockedDoors.]` and the flag of the game. A place that changes has two versions, with a `[State.]` section of Open San Andreas, as in `places/catalina_cabin.py`.
+- **It fits the story.** Some places belong to a person or a mission. A place that nobody should enter yet stays locked, with `[LockedDoors.]` and the flag of the game. A place that changes has two versions, with a `[State.]` section of [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html), as in `places/catalina_cabin.py`.
 - **People can walk** from the street to each part of the room and out of the other doors.
-- **The shop works.** Open San Andreas moves the points of the shop script with one rotation and one offset. So the counter, the seller and these points must stay in the same arrangement as in the original room. You may lower things and remove decoration. Never mirror a room.
+- **The shop works.** [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) moves the points of the shop script with one rotation and one offset. So the counter, the seller and these points must stay in the same arrangement as in the original room. You may lower things and remove decoration. Never mirror a room.
 
 ## Details that people notice
 
@@ -118,7 +118,7 @@ The files `test_*.py` in `kit` are the tests of these tools.
 
 ## Your own models and textures
 
-- `p.texture(name, picture)` puts a Pillow image into the archive of your place. `p.texture(name, like=(archive, texture))` copies one of the game.
+- `p.texture(name, picture)` puts a [Pillow](https://github.com/python-pillow/Pillow) image into the archive of your place. `p.texture(name, like=(archive, texture))` copies one of the game.
 - `p.make(parts, position, collision)` puts a model of yours into the room and uses one of the 20 numbers. Put several small things that stand together into one model.
 - Give each thing its true size and thickness, and colours for day and night on its points like the models around it. Without them it is too bright at night.
 - Models are visible only from the front of each face, except when their flags contain `0x200000`.
@@ -138,7 +138,7 @@ The files `test_*.py` in `kit` are the tests of these tools.
 - **Other tools.** `p.move(name, near, by)` moves a thing of the map together with its simple copy for far away. `p.opening(..., degrees=, around=)` is an opening at an angle. `cut.window(p, wall)` cuts the hole for a window that `sets.window()` has made. `kit/test_place.py` shows each of them.
 - **Sharper pictures.** `scene.picture(..., textures=512)` uses more than the 128 pixels of the checks, and `textures={'my_signs': 1024, None: 256}` does it for single textures.
 - **People in photos.** `film.person(model, at, looks_at)` is somebody with the arms down. With `arms_down=False`, the arms stand out as in the model file.
-- **The box of a zone** in Open San Andreas has straight sides. Keep it close to the room, so that it covers as little of the street as possible.
+- **The box of a zone** in [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) has straight sides. Keep it close to the room, so that it covers as little of the street as possible.
 
 ## Other files here
 

@@ -6,7 +6,7 @@ Read BRIEF.md first and do everything it says (it names README.md, METHOD.md, SE
 - Look at the open places with `python spread.py`, and keep the distance that your order names, also to places in `places/` that are not finished.
 - No casino, nothing that belongs to one, nothing whose room a mission needs, no building that the game or an installed mod uses for a shop or a home.
 - No point of a mission within 30 m of the door (kit/contents.py and main.scm). People keep away during the missions that `h.check()` names (`h.away_during`).
-- People of ours have day plans (`life.Home` in kit/life.py, as in places/sound_studio_ls.py). `[Crowd.]` people with fixed points (`Ped1=`) are for guests that stay in one spot, such as an audience: Room Life creates them unseen, but they have no day. A seller comes only where a shop script needs him.
+- People of ours have day plans (`life.Home` in kit/life.py, as in places/sound_studio_ls.py). `[Crowd.]` people with fixed points (`Ped1=`) are for guests that stay in one spot, such as an audience: [Room Life](https://github.com/Jorl17/gtasa-walk-in-rooms/tree/main/room-life) creates them unseen, but they have no day. A seller comes only where a shop script needs him.
 - When the same model stands on the map more than once, change only yours with a `[Map] Swap`.
 - When the building is deeper than you need, close the back with a wall. A small full room is better than a large empty one: nowhere more than about 3 x 3 m bare without a reason.
 
