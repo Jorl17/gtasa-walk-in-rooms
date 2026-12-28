@@ -41,9 +41,9 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 We do not change the files of the game or of other mods. The mod folder contains new models, collision, textures and map files, and settings for [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html) and for two add-ons.
 
-- **The building** gets a copy of its model with an opening for each door and window, and space inside. The room is in that space, so there is no teleport and no loading screen.
+- **The building** is replaced with a copy of the model, with an opening for each door and window, and space inside. The room is in that space, so there is no teleport and no loading screen.
 - **The shops** are run by [Open San Andreas](https://libertycity.net/files/gta-san-andreas/97979-open-san-andreas-interiors-in-the-style.html), which moves the points of the original shop into the new room.
-- **`AppRecipes.WalkInRooms.asi`** does what models cannot do. It brings the original room back for missions and dates that need it, shows icons on the map, keeps save icons working, stops plants from growing through the floor, and does not draw things that nobody can see.
+- **`AppRecipes.WalkInRooms.asi`** does what models cannot do. The original room is back for missions and dates that take place there. The add-on also shows icons on the map, keeps save icons working, stops plants from growing through the floor, and does not draw things that nobody can see.
 - **`AppRecipes.RoomLife.asi`** adds the people, the music and the films.
 
 ## What is in here
@@ -68,4 +68,4 @@ The checks of the rooms run while they are built. The tests of [Room Life](https
 
 ## Licence
 
-GNU General Public License, version 3, see [LICENSE](LICENSE). GTA San Andreas, its models and its textures belong to Rockstar Games, and the other mods belong to their authors. This project has no connection to them.
+GNU General Public License, version 3, see [LICENSE](LICENSE). GTA San Andreas, with the models and textures, belongs to Rockstar Games, and the other mods belong to their authors. This project has no connection to them.
